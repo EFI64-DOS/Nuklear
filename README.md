@@ -9,5 +9,8 @@ have no Java or Nuklear dependency.
 The JamVM AWT peers and Swing delegates supply bounds, text and state.
 Java handles input, model updates and listener dispatch. See
 `jamvm/examples/Counter.java` and `jamvm/examples/Widgets.java`.
-Use the MIT option in upstream/LICENSE for Nuklear. The adapter is
-GPL-2.0-or-later.
+Use the MIT option in upstream/LICENSE for Nuklear.
+
+## License
+
+Original EFI64-DOS contributions use [GPL-2.0-only OR GPL-3.0-or-later](LICENSE), subject to the exceptions listed there.

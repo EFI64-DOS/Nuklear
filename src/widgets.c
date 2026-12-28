@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-or-later
 #include <string.h>
 #include "os_api.h"
 #define NK_INCLUDE_FIXED_TYPES
