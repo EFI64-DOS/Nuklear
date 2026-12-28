@@ -1,0 +1,5 @@
+prepare_source(Nuklear Immediate-Mode-UI/Nuklear 915127a78a8e2695c6afcc3580697b4755a6cc83 nuklear.h)
+add_library(nuklear STATIC src/widgets.c)
+target_include_directories(nuklear PRIVATE upstream)
+target_link_libraries(nuklear PRIVATE EFI64DOS::runtime)
+target_compile_options(nuklear PRIVATE -O2)
