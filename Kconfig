@@ -1,0 +1,2 @@
+comment "Nuklear widgets are linked into JamVM"
+    depends on JAVA
